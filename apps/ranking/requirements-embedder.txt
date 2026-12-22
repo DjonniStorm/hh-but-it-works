@@ -3,7 +3,7 @@
 # Pinned build stack used for the committed artifact (see embedder.meta.json).
 -r requirements.txt
 torch==2.13.0
-transformers==5.10.1
+transformers==5.25.0
 huggingface_hub>=0.27,<1
 tokenizers>=0.20,<1
 onnx>=1.16,<2
